@@ -96,7 +96,7 @@ docker run -d --name cs16-server --restart unless-stopped \
   -e CS_MAP=de_dust2 \
   -e CS_USER="CS 1.6 Server" \
   -e CS_PASSWORD=changeme \
-  YOUR_DOCKERHUB_USER/cs16-server:latest
+  ouahib2456/cs16-server:latest
 ```
 
 If the image still forces LAN mode, pass the game command directly:
