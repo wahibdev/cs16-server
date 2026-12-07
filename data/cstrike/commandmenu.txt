@@ -1,0 +1,235 @@
+//--------------------------------------------------------------------------------//
+// Counter-Strike commandmenu |                               //
+// Made by ResurseCS.Com                                 |                               //
+//--------------------------------------------------------------------------------//
+"0" "Comenzi Server"
+
+{
+"1" "Planteaza Laser"	"say /lm" 
+"2" "Reset Score"	"say /rs"
+"3" "Meniu"	"say /menu"
+"4" "Shop Menu"	"say /shopmenu"
+"4" "Buy"	"say /buy"
+}
+
+"0" "Creste FPS"
+
+{
+"1" "FPS Boost"	"exec fps.cfg" 
+}
+"2" "-Optiuni-"
+{
+"1" "Mana in care ti arma"
+{
+"1" "Dreapta" "cl_righthand 1"
+"2" "Stanga" "cl_righthand 0"
+}
+"2" "Ajutor automat"
+{
+"1" "Da" "setinfo _ah 1"
+"2" "Nu" "setinfo _ah 0"
+}
+"3" "Tip Meniu"
+{
+"1" "Text si imagini" "setinfo _vgui_menus 1"
+"2" "Text" "setinfo _vgui_menus 0"
+}
+"4" "Cumparare automata"
+{
+"1" "Da" "setinfo _cl_autowepswitch 1"
+"2" "Nu" "setinfo _cl_autowepswitch 0"
+}
+"5" "Efecte ale vremi"
+{
+"1" "Da" "cl_weather 1"
+"2" "Nu" "cl_weather 0"
+}
+"6" "Numele jucatorului in centru"
+{
+"1" "Da" "hud_centerid 1"
+"2" "Nu" "hud_centerid 0"
+}
+"7" "Tip Radar"
+{
+"1" "Vechi" "cl_radartype 0"
+"2" "Nou" "cl_radartype 1"
+}
+}
+"3" "-Setarile mele-"
+{
+"1" "-Net Graph-"
+{
+"1" "Net Graph 1" "net_graph 1"
+"2" "Net Graph 2" "net_graph 2"
+"3" "Net Graph 3" "net_graph 3"
+"6" "Net Graph stanga" "net_graphpos 3"
+"7" "Net Graph dreapta" "net_graphpos 1"
+"8" "Net Graph mijloc" "net_graphpos 2"
+"9" "Net Graph Off" "net_graph 0"
+}
+"2" "-Volume-"
+{
+"1" "Maxim " "Volume 2"
+"2" "Loud " "volume 1.60"
+"2" "Normal " "volume 1.12"
+"3" "Medium " "volume 0.9"
+"4" "Low" "volume 0.35"
+"5" "Mute" "volume 0"
+}
+"3" "-Arata FPS-"
+{
+"1" "Da" "cl_showfps 1"
+"2" "Nu" "cl_showfps 0"
+}
+"4" "Schimba numele" "messagemode name"
+"5" "Sensitivity" "messagemode sensitivity"
+"6" "Remove Siege style echo" "room_type 0"
+"7" "Reconnect" "retry"
+}
+"4" "-Marime tinta-"
+{
+"1" "Size"
+{
+"1" "Mare" "cl_crosshair_size large"
+"2" "Normal" "cl_crosshair_size medium"
+"3" "Mica" "cl_crosshair_size small"
+}
+"2" "Transparent target"
+{
+"1" "Yes" "cl_crosshair_translucent 1"
+"2" "No" "cl_crosshair_translucent 0"
+}
+"3" "The dynamic target"
+{
+"1" "Yes" "cl_dynamiccrosshair 1"
+"2" "No" "cl_dynamiccrosshair 0"
+}
+"4" "Change color" "adjust_crosshair"
+}
+"5" "-Comenzi Server-"
+{
+"1" "The Time" "say thetime"
+"2" "Next Map" "say nextmap"
+"3" "Time Left" "say timeleft"
+"4" "Top15" "say /top15"
+"5" "Rank" "say /rank"
+"6" "rate fibra" "rate 12500;cl_rate 12500;cl_updaterate 30;cl_cmdrate 40;say [CS:Carbon]My rates have been set for broadband"
+"7" "rate isdn" "rate 7000;cl_rate 6750;cl_updaterate 25;cl_cmdrate 30;say [CS:Carbon]My rates have been set for isdn"
+"8" "rate 56k" "rate 4000;cl_rate 3750;cl_updaterate 20;cl_cmdrate 30;say [CS:Carbon]My rates have been set for 56k"
+"9" "Admins Online" "say /Admin"
+"10" "Admin Who" "admin_who"
+"11" "Reset Score" "say /rs"
+"12" "Register" "say /register"
+"12" "Map Played" "say /harti"
+}
+"6" "-Boti-"
+{
+"1" "Adauga boti CT" "bot_add_ct;say Added 1 bot to CT"
+"2" "Adauga boti T" "bot_add_t;say Added 1 bot to T"
+"3" "Adauga 5 boti" "bot_quota 5;say Added 5 bots"
+"4" "Adauga 10 boti" "bot_quota 10;say Added 10 bots"
+"5" "Adauga 20 boti" "bot_quota 20;say Added 20 bots"
+"6" "Omoara toti botii" "bot_kill;say All bots killed"
+"7" "Kick la toti botii" "bot_kick;say All bots kicked"
+}
+"6" "-Culoare chat-"
+{
+"1" "Portocaliu deschis" "con_color 255+204+0"
+"2" "Portocaliu" "con_color 255+102+0"
+"3" "Verde" "con_color 0+255+0"
+"4" "Rosu" "con_color 255+0+0"
+"5" "Galben" "con_color 255+255+0"
+"6" "Albastru" "con_color 0+0+255"
+"7" "Alb" "con_color 255+255+255"
+"8" "Negru" "con_color 0+0+0"
+"9" "Normal" "con_color 255+180+30"
+}
+"7" "-Spune-"
+{
+"1" "Buna dimineata!" "say Buna dimineata!"
+"2" "Salut" "say Salut"
+"3" "Bye" "say Bye"
+"4" "Noapte buna!" "say Noapte buna!"
+"5" "Resetscore" "say /resetscore"
+"6" "Respawn" "say /respawn"
+"7" "Rates" "say /rates"
+"8" "Knife" "say /knife"
+}
+"8" "-Inregistreaza Demo-" 
+{
+"1" "Start register"       "messagemode record"
+"2" "Stop register"	        "stop"
+"3" "Play register"	        "messagemode playdemo"             
+}                
+"9" "-Schimba Harta-" 
+{
+"1" "De Dust 1"	"map de_dust" 
+"2" "De Dust 2"	"map de_dust2"
+"3" "AWP"	"map awp_map"
+"4" "SNOW"	"map fy_snow"
+"5" "Another"	"messagemode map"
+}
+"10" "Grafica" 
+{
+"*" "Graphic"
+{
+"*" "Minmodels"
+{
+"*" "Disable" 		"cl_minmodels 0"
+"*" "Enable" 		"cl_minmodels 1"
+}
+"*" "Shadows"
+{
+"*" "Disable"		"cl_shadows 0"
+"*" "Enable"		"cl_shadows 1"
+}
+"*" "Weather effects"
+{
+"*" "Disable"		"cl_weather 0"
+"*" "Enable" 		"cl_weather 1"
+}
+"*" "Detail textures"
+{
+"*" "Disable" 		"r_detailtextures 0"
+"*" "Enable" 		"r_detailtextures 1"
+}
+"*" "Polygon offset"
+{
+"*" "ATI" 		"gl_polyoffset 0.1"
+"*" "nVidia" 		"gl_polyoffset 4"
+}
+}
+"*" "Huds"
+{	
+"*" "Hud Fastswitch"
+{
+"*" "Disable"		"hud_fastswitch 0"
+"*" "Enable"		"hud_fastswitch 1"
+}
+"*" "Hud Draw"
+{
+"*" "Disable" 			"hud_draw 0"
+"*" "Enable" 			"hud_draw 1"
+}
+"*" "Chat"
+{
+"*" "Disable" 		"hud_saytext 0"
+"*" "Enable" 		"hud_saytext 1"
+}
+"*" "Time saytext" 			"messagemode hud_saytext_time"
+"*" "Time history" 			"messagemode hud_drawhistory_time"
+"*" "Time deathnotice" 			"messagemode hud_deathnotice_time"
+}
+"*" "Resolutie"
+{
+"*" "Resolution: 640 x 480" 				"_setvideomode 640 x 480;_restart"
+"*" "Resolution: 800 x 600" 				"_setvideomode 800 x 600;_restart"
+"*" "Resolution: 1024 x 768" 				"_setvideomode 1024 x 768;_restart"
+"*" "Resolution: 1280 x 1024" 				"_setvideomode 1280 x 1024;_restart"
+}
+}
+}
+"11" "Iesi din joc" "quit"
+"12" "Restart" "sv_restartround 1"
+"13" "Inchide Meniu "slot10"
+
